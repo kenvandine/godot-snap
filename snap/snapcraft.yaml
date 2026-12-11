@@ -1,6 +1,6 @@
 name: godot-4
-base: core24
-version: 4.7.2
+base: core26
+version: 4.8
 summary: The game engine you've been waiting for.
 description: |
   The Godot Engine is a free, all-in-one, cross-platform game engine that makes it easy for you to create 2D and 3D games.
@@ -38,16 +38,18 @@ parts:
   dotnet:
     plugin: nil
     stage-packages:
-      - dotnet-sdk-8.0
-      - dotnet-runtime-8.0
-      - dotnet8
+      - dotnet-sdk-10.0
+      - dotnet-runtime-10.0
+      - dotnet10
       - dotnet-host
+      - libunwind8
 
     prime:
       - usr/bin/dotnet
       - usr/lib/dotnet
       - usr/lib/*/liblttng-ust*
       - usr/lib/*/libnuma*
+      - usr/lib/*/libunwind*
 
   libs:
     plugin: nil
